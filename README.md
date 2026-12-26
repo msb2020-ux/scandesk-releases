@@ -17,7 +17,8 @@ Help > Copy logs for support writes the logs (file names and actions only, never
 ## Release notes
 
 ## 0.14.19 - No more Windows Security question after an update (2026-12-26)
-One fix on top of 0.14.18, which came two days earlier; what 0.14.18 brought is in the section below.
+One fix, two days after 0.14.18. Coming from 0.14.13? This update brings both; the main changes of 0.14.18 are
+listed under the fix.
 
 - **ScanDesk no longer asks to be allowed through Windows Security after every update.** On a PC where Windows'
   Controlled folder access (ransomware protection) is on, ScanDesk said after each update that it was not on the
@@ -29,5 +30,16 @@ One fix on top of 0.14.18, which came two days earlier; what 0.14.18 brought is 
   an administrator password: choose No. *Help > Allow ScanDesk through Windows Security* does it later.
 - *Help > Allow ScanDesk through Windows Security* says what it knows when the list cannot be read, and offers to
   add ScanDesk again.
+
+Also new since 0.14.13 (these came with 0.14.18)
+- **A document opens at 100%** (its real size) instead of stretched to the width of the window, on the monitor
+  ScanDesk is on, and where you last put the viewer. *File > Options > Viewer > Open documents at* has the choice:
+  100%, fit the width, or fit the whole page.
+- **Search finds words in folders nobody has opened.** While the PC is not in use, ScanDesk reads those documents,
+  newest first. No file is changed by this; *File > Options* shows the progress and has the switch.
+- **ScanDesk no longer grows in memory with every document that is opened,** starts faster after Windows has
+  started, and reads scanned pages for search faster.
+- The welcome box with the first tips no longer comes back after every update.
+- The full list is under 0.14.18 on the releases page.
 
 526 automated tests pass.
